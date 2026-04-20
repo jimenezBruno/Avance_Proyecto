@@ -4,7 +4,7 @@ import { CommonModule } from '@angular/common';
 @Component({
   selector: 'app-home',
   standalone: true,
-  imports: [CommonModule], // 👈 ESTA LÍNEA ES LA CLAVE
+  imports: [CommonModule], 
   templateUrl: './home.html',
   styleUrls: ['./home.css']
 })
